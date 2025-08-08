@@ -1,0 +1,16 @@
+{
+  "logFiles": [
+    "/path/to/your/claude/usage.jsonl"
+  ],
+  "thresholds": {
+    "daily": 2.50,
+    "weekly": 10,
+    "monthly": 30
+  },
+  "pricing": {
+    "claude-3.5-sonnet": { "inputPerThousand": 3.0, "outputPerThousand": 15.0 },
+    "claude-3-opus": { "inputPerThousand": 15.0, "outputPerThousand": 75.0 },
+    "claude-3-haiku": { "inputPerThousand": 0.25, "outputPerThousand": 1.25 },
+    "default": { "inputPerThousand": 1.0, "outputPerThousand": 2.0 }
+  }
+}
